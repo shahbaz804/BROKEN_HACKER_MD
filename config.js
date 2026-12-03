@@ -1,5 +1,5 @@
 module.exports = {
-  phoneNumber: '923273403318', // country code + number, digits only
+  phoneNumber: '923203734432', // country code + number, digits only
   owners: ['923273403318'],    // owner numbers (can use owner-only commands)
   prefix: '.',
   mode: 'public', // public = everyone; private = owner only; groups and DMs both supported
